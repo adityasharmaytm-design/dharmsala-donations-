@@ -1,2 +1,0 @@
-# dharmsala-donations-
-dharmashaala  donations 
