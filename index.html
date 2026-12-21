@@ -1,55 +1,563 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dharmshala Seva | Seva • Sanskar • Samarpan</title>
-<meta name="description" content="Dharmshala Seva — धर्मशालाओं की जानकारी और सेवा-सहयोग का मंच।">
-<style>
-:root{--red:#a20d12;--orange:#ed6b12;--cream:#fff4dc;--gold:#ffd52a;--ink:#241d19}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fffaf0;line-height:1.55}
-header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 4%;background:#fff8e9;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0001;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:12px;color:var(--red)}.om{font-size:2.7rem;color:var(--orange);line-height:1}.logo strong{font-family:Georgia,serif;font-size:clamp(1.4rem,3vw,2.3rem);display:block}.logo small{font-weight:bold;letter-spacing:2px;color:#3c2b22}
-nav{display:flex;gap:clamp(10px,2vw,28px);flex-wrap:wrap}nav a{color:#191919;text-decoration:none;font-weight:800}nav a:hover{color:var(--orange)}
-.hero{min-height:390px;padding:55px 5%;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#17100ddd 0%,#17100d9c 43%,#17100d10 100%),url('https://images.unsplash.com/photo-1606293926075-69a00db047d5?auto=format&fit=crop&w=1900&q=85') center/cover}
-.hero-content{max-width:650px}.hero h1{font-family:Georgia,serif;font-size:clamp(2.5rem,5vw,4rem);line-height:1.05;margin:0 0 12px}.hero h1 span{color:#ffdf00}.hero p{font-size:1.1rem;font-weight:600;max-width:560px}.cta{display:inline-block;background:#e10f16;color:#fff;border:2px solid #fff;border-radius:40px;padding:12px 24px;font-size:1.15rem;font-weight:900;text-decoration:none;margin-top:12px}.slogan{display:inline-block;background:#c91017;padding:16px 22px;transform:rotate(-4deg);font-family:Georgia,serif;font-weight:bold;font-size:1.35rem;margin-top:22px}
-.strip{display:grid;grid-template-columns:repeat(4,1fr);background:var(--cream);padding:20px 4%;gap:12px}.strip div{display:flex;align-items:center;gap:12px;justify-content:center;border-right:1px solid #ddc99f}.strip div:last-child{border:0}.strip b{font-size:1.05rem}.strip span{font-size:2rem}
-section{padding:42px 4%}.heading{text-align:center;color:var(--red);font-family:Georgia,serif;font-size:2rem;margin:0 0 24px}.heading:before,.heading:after{content:"";display:inline-block;width:8vw;max-width:130px;border-top:2px solid #c5161d;vertical-align:middle;margin:0 15px}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.card{background:#fff1d4;border-radius:13px;overflow:hidden;box-shadow:0 3px 12px #5d301b20;text-align:center;border:1px solid #f0dfbd}.card img{width:100%;height:145px;object-fit:cover;display:block}.card h3{font-size:1.03rem;margin:10px 8px 3px}.card p{margin:0 8px 12px;font-weight:700}.pin{color:#e21a20}
-.more{display:inline-block;margin-top:18px;background:var(--orange);color:white;padding:10px 20px;border-radius:24px;text-decoration:none;font-weight:bold}
-.donate{background:#fff1d4;text-align:center}.donate h2{color:var(--red);font-family:Georgia,serif;font-size:2rem;margin:0}.donate p{max-width:760px;margin:12px auto}.donate .cta{background:var(--red)}
-footer{background:#9f090f;color:#fff;padding:24px 4%;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}footer h3{margin:0 0 6px}footer p{margin:2px 0}
-.note{font-size:.88rem;color:#6b5545;text-align:center;padding:12px;background:#fff9ed}
-@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.strip{grid-template-columns:repeat(2,1fr)}.strip div:nth-child(2){border-right:0}}
-@media(max-width:560px){header{position:static}.logo small{letter-spacing:1px}nav{width:100%;justify-content:center}.hero{min-height:430px;background-position:60% center}.slogan{font-size:1rem}.cards{grid-template-columns:1fr 1fr;gap:10px}.card img{height:115px}.card h3{font-size:.9rem}.strip{padding:14px 3%}.strip div{justify-content:flex-start;border:0}footer{grid-template-columns:1fr}.heading:before,.heading:after{width:5vw;margin:0 7px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dharmshala Seva | Seva • Sanskar • Samarpan</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+      background-color: #fffaf5;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #d84315;
+      color: white;
+      padding: 15px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .logo span {
+      font-size: 13px;
+      display: block;
+      font-weight: normal;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: linear-gradient(rgba(30, 15, 5, 0.72), rgba(30, 15, 5, 0.72)),
+                  url('https://images.unsplash.com/photo-1606293926075-69a00db047d5?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 24px auto;
+      font-size: 18px;
+      color: #f5e6d8;
+    }
+    .btn-primary {
+      background-color: #ff6f00;
+      color: white;
+      padding: 12px 26px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      display: inline-block;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary:hover {
+      background-color: #e65100;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .feature-box {
+      background: white;
+      padding: 20px 16px;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid #e6d5c5;
+      border-top: 4px solid #f57c00;
+    }
+    .feature-box h3 {
+      font-size: 17px;
+      margin: 8px 0 4px 0;
+      color: #bf360c;
+    }
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 35px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      color: #bf360c;
+      margin-bottom: 8px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: #555;
+      margin-bottom: 28px;
+      font-size: 16px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #ddd;
+      cursor: pointer;
+    }
+    .card:hover {
+      border-color: #e65100;
+    }
+    .card-banner {
+      height: 120px;
+      background-color: #ef6c00;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 36px;
+    }
+    .card-banner span {
+      font-size: 14px;
+      margin-top: 5px;
+      font-weight: bold;
+    }
+    .card-body {
+      padding: 18px;
+      text-align: center;
+    }
+    .city-badge {
+      display: inline-block;
+      background: #fff3e0;
+      color: #e65100;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .card-body h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+    .card-body p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 14px;
+    }
+    .card-btn {
+      background: #e65100;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+    }
+    .donate-banner {
+      background: #fff3e0;
+      border: 1px solid #ffcc80;
+      border-radius: 8px;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .contact-card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+    .contact-card h3 {
+      color: #d84315;
+      margin-bottom: 8px;
+    }
+    .contact-card a {
+      color: #2c2c2c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background: #2b1810;
+      color: #e0cfc5;
+      text-align: center;
+      padding: 20px 15px;
+      margin-top: 35px;
+      font-size: 14px;
+    }
+    /* Simple Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.65);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      padding: 15px;
+    }
+    .modal-box {
+      background: white;
+      border-radius: 8px;
+      max-width: 440px;
+      width: 100%;
+      padding: 24px;
+      position: relative;
+      text-align: center;
+      border: 2px solid #e65100;
+    }
+    .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 26px;
+      cursor: pointer;
+      color: #555;
+      font-weight: bold;
+    }
+    .modal-box h2 {
+      color: #d84315;
+      margin: 6px 0 8px 0;
+      font-size: 22px;
+    }
+    .info-box {
+      background: #fff8f1;
+      border: 1px solid #ffe0b2;
+      border-radius: 6px;
+      padding: 12px;
+      margin: 12px 0;
+      text-align: left;
+      font-size: 15px;
+    }
+    .info-box p {
+      margin-bottom: 6px;
+    }
+    .upi-box {
+      background: #e8f5e9;
+      border: 1px dashed #2e7d32;
+      padding: 12px;
+      border-radius: 6px;
+      margin: 12px 0;
+    }
+    .action-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn-upi {
+      background: #2e7d32;
+      color: white;
+      padding: 11px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: block;
+    }
+    .btn-copy {
+      background: #f57c00;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .btn-call {
+      background: #1565c0;
+      color: white;
+      padding: 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: block;
+    }
+  </style>
 </head>
 <body>
-<header>
- <div class="logo"><span class="om">ॐ</span><div><strong>Dharmshala Seva</strong><small>Seva • Sanskar • Samarpan</small></div></div>
- <nav><a href="#home">🏠 Home</a><a href="#about">ℹ️ About</a><a href="#dharmshalas">🛕 Dharmshalas</a><a href="#donate">❤️ Donate</a><a href="#contact">✉️ Contact</a></nav>
-</header>
-<section class="hero" id="home">
- <div class="hero-content"><h1>Dharmshala <span>Seva</span></h1><h2>Aapka Sahayog, Sabke Liye Aashray</h2>
- <p>Bharat ki dharmshalayon ko sahyog dekar, yatriyon, garibon aur zaruratmand logon ke liye suvidha aur seva pradan karna hi hamara lakshya hai.</p>
- <a class="cta" href="#donate">♥ Donate Now →</a></div>
- <div class="slogan">Seva hi<br>Param Dharma hai</div>
-</section>
-<div class="strip" id="about">
- <div><span>🛕</span><b>Dharmshala Network<br><small>Pure Bharat Me</small></b></div>
- <div><span>👨‍👩‍👧</span><b>Sabke Liye Seva<br><small>Yatri, Garib, Zaruratmand</small></b></div>
- <div><span>🤝</span><b>Aapka Yogdan<br><small>Badi Seva Mein Badalta Hai</small></b></div>
- <div><span>🌱</span><b>Behtar Kal<br><small>Seva Se Samriddhi</small></b></div>
-</div>
-<section id="dharmshalas">
- <h2 class="heading">Hamari Pramukh Dharmshalayen</h2>
- <div class="cards">
-  <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=900&q=80" alt="भारतीय मंदिर की वास्तुकला"><h3>Kashi Vishwanath Dharmshala</h3><p><span class="pin">📍</span> Varanasi, Uttar Pradesh</p></article>
-  <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1606293926075-69a00db047d5?auto=format&fit=crop&w=900&q=80" alt="मंदिर परिसर की वास्तुकला"><h3>Shri Ram Dharmshala</h3><p><span class="pin">📍</span> Ayodhya, Uttar Pradesh</p></article>
-  <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1600100397608-f0107b7c6d5b?auto=format&fit=crop&w=900&q=80" alt="भारत की पारंपरिक धार्मिक इमारत"><h3>Shree Krishna Dharmshala</h3><p><span class="pin">📍</span> Mathura, Uttar Pradesh</p></article>
-  <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=80" alt="भारत की मंदिर वास्तुकला"><h3>Mata Vaishno Dharmshala</h3><p><span class="pin">📍</span> Katra, Jammu & Kashmir</p></article>
- </div>
- <p class="note">नोट: ये तस्वीरें संबंधित धर्मशालाओं की प्रमाणित तस्वीरें नहीं, बल्कि भारतीय धार्मिक/विरासत वास्तुकला की प्रतिनिधि तस्वीरें हैं। नाम और स्थान उदाहरण के तौर पर दिखाए गए हैं; प्रकाशित करने से पहले सही संस्था, पता और अनुमति की पुष्टि करें।</p>
-</section>
-<section class="donate" id="donate"><h2>Seva Mein Aapka Yogdan</h2><p>दान की सुविधा अभी सक्रिय नहीं है। वास्तविक दान शुरू करने से पहले अधिकृत संस्था की अनुमति, सही बैंक/भुगतान विवरण और सुरक्षित भुगतान व्यवस्था जोड़ें।</p><a class="cta" href="#contact">Contact Us</a></section>
-<footer id="contact"><div><h3>☎ Contact Us</h3><p>अपना सत्यापित सार्वजनिक फोन नंबर यहाँ जोड़ें</p></div><div><h3>✉ Email Us</h3><p>अपना आधिकारिक ईमेल यहाँ जोड़ें</p></div><div><h3>📍 Our Address</h3><p>अपना सत्यापित कार्यालय पता यहाँ जोड़ें</p></div></footer>
-</body></html>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      ॐ Dharmshala Seva
+      <span>Seva • Sanskar • Samarpan</span>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#dharmshalas">Dharmshalas</a>
+      <a href="#donate">Donate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Ayodhya Dharmshala Background -->
+  <section id="home" class="hero">
+    <h1>Aapka Sahayog, Sabke Liye Aashray</h1>
+    <p>Bharat ki dharmshalayon ko sahyog dekar, yatriyon, garibon aur zaruratmand logon ke liye suvidha aur seva pradan karna hi hamara lakshya hai.</p>
+    <a href="#dharmshalas" class="btn-primary">♥ Dharmshala Chunein & Donate Karein →</a>
+  </section>
+
+  <!-- Highlights -->
+  <div id="about" class="features">
+    <div class="feature-box">
+      <div style="font-size: 28px;">🛕</div>
+      <h3>Dharmshala Network</h3>
+      <p>Pure Bharat Me</p>
+    </div>
+    <div class="feature-box">
+      <div style="font-size: 28px;">👨‍👩‍👧</div>
+      <h3>Sabke Liye Seva</h3>
+      <p>Yatri, Garib, Zaruratmand</p>
+    </div>
+    <div class="feature-box">
+      <div style="font-size: 28px;">🤝</div>
+      <h3>Aapka Yogdan</h3>
+      <p>Badi Seva Mein Badalta Hai</p>
+    </div>
+    <div class="feature-box">
+      <div style="font-size: 28px;">🌱</div>
+      <h3>Behtar Kal</h3>
+      <p>Seva Se Samriddhi</p>
+    </div>
+  </div>
+
+  <!-- Dharmshalas Section -->
+  <section id="dharmshalas" class="section">
+    <h2 class="section-title">Hamari Pramukh Dharmshalayen</h2>
+    <p class="section-subtitle">Kisi bhi shahar par click karke wahan ki Dharmshala, Contact Number aur Donation details dekhein:</p>
+
+    <div class="cards-grid">
+      <!-- Varanasi -->
+      <div class="card" onclick="openDharmshala('varanasi')">
+        <div class="card-banner">
+          🛕
+          <span>VARANASI, UP</span>
+        </div>
+        <div class="card-body">
+          <span class="city-badge">📍 Varanasi, Uttar Pradesh</span>
+          <h3>Kashi Vishwanath Dharmshala</h3>
+          <p>Yatriyon ke liye bhojan, vishram aur seva suvidha.</p>
+          <button class="card-btn">Kholein & Donate Karein →</button>
+        </div>
+      </div>
+
+      <!-- Ayodhya -->
+      <div class="card" onclick="openDharmshala('ayodhya')">
+        <div class="card-banner">
+          🚩
+          <span>AYODHYA, UP</span>
+        </div>
+        <div class="card-body">
+          <span class="city-badge">📍 Ayodhya, Uttar Pradesh</span>
+          <h3>Shri Ram Dharmshala</h3>
+          <p>Ramnagari aane wale shradhaluon ke liye nishulk aashray.</p>
+          <button class="card-btn">Kholein & Donate Karein →</button>
+        </div>
+      </div>
+
+      <!-- Gorakhpur -->
+      <div class="card" onclick="openDharmshala('gorakhpur')">
+        <div class="card-banner">
+          🕉️
+          <span>GORAKHPUR, UP</span>
+        </div>
+        <div class="card-body">
+          <span class="city-badge">📍 Gorakhpur, Uttar Pradesh</span>
+          <h3>Gorakhnath Seva Dharmshala</h3>
+          <p>Gorakhpur mein yatriyon aur zaruratmand parivaron ki seva.</p>
+          <button class="card-btn">Kholein & Donate Karein →</button>
+        </div>
+      </div>
+
+      <!-- Mathura -->
+      <div class="card" onclick="openDharmshala('mathura')">
+        <div class="card-banner">
+          🦚
+          <span>MATHURA, UP</span>
+        </div>
+        <div class="card-body">
+          <span class="city-badge">📍 Mathura, Uttar Pradesh</span>
+          <h3>Shree Krishna Dharmshala</h3>
+          <p>Braj yatriyon ke liye aashray aur prasad seva.</p>
+          <button class="card-btn">Kholein & Donate Karein →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Donation Section -->
+  <section id="donate" class="section">
+    <div class="donate-banner">
+      <h2 style="color: #bf360c; margin-bottom: 10px;">Seva Mein Aapka Yogdan</h2>
+      <p style="max-width: 650px; margin: 0 auto 18px auto;">Aap upar diye gaye kisi bhi shahar (Varanasi, Ayodhya, Gorakhpur, Mathura) par click karke seedhe us Dharmshala ke UPI ya Contact Number par sahyog bhej sakte hain.</p>
+      <button class="btn-primary" onclick="openDharmshala('ayodhya')">Ayodhya Dharmshala Mein Donate Karein</button>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-subtitle">Kisi bhi sahayata ya dharmshala jankari ke liye sampark karein</p>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>☎ Phone / WhatsApp</h3>
+        <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>✉ Email Us</h3>
+        <p><a href="mailto:seva@dharmshalaseva.org">seva@dharmshalaseva.org</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>📍 Head Office</h3>
+        <p>Ayodhya / Varanasi, Uttar Pradesh, India</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Dharmshala Seva | Seva • Sanskar • Samarpan</p>
+    <p style="font-size: 12px; margin-top: 6px; opacity: 0.85;">Note: Website live karne se pehle sabhi contact numbers, address aur UPI ID ko apne satyapit vivaran se badal lein.</p>
+  </footer>
+
+  <!-- Popup Modal for Dharmshala Details & Donation -->
+  <div id="dharmshalaModal" class="modal-overlay" onclick="outsideClick(event)">
+    <div class="modal-box">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <span id="modalCity" class="city-badge">City</span>
+      <h2 id="modalTitle">Dharmshala Name</h2>
+      <p id="modalDesc" style="font-size: 14px; color: #555;"></p>
+
+      <div class="info-box">
+        <p><strong>📍 Pata:</strong> <span id="modalAddress"></span></p>
+        <p><strong>☎ Contact Number:</strong> <span id="modalPhone"></span></p>
+        <p><strong>🕒 Samay:</strong> 24 Ghante Seva Uplabdh</p>
+      </div>
+
+      <div class="upi-box">
+        <p style="font-size: 14px; color: #1b5e20; font-weight: bold;">♥ Seva Sahyog (UPI ID)</p>
+        <p id="modalUpi" style="font-size: 18px; font-weight: bold; margin-top: 4px; color: #000;">example@upi</p>
+      </div>
+
+      <div class="action-buttons">
+        <a id="upiBtn" href="#" class="btn-upi">📱 UPI App se Donate Karein →</a>
+        <button class="btn-copy" onclick="copyUpi()">📋 UPI ID Copy Karein</button>
+        <a id="callBtn" href="#" class="btn-call">📞 Dharmshala mein Call Karein</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const dharmshalaList = {
+      varanasi: {
+        city: "Varanasi, Uttar Pradesh",
+        title: "Kashi Vishwanath Dharmshala",
+        desc: "Kashi aane wale yatriyon aur garibon ke liye thaharne aur bhojan ki uttam vyavastha.",
+        address: "Godowlia Chowk, Kashi Vishwanath Marg, Varanasi, UP",
+        phone: "+919876543210",
+        phoneDisplay: "+91 98765 43210",
+        upi: "varanasi.seva@upi"
+      },
+      ayodhya: {
+        city: "Ayodhya, Uttar Pradesh",
+        title: "Shri Ram Dharmshala",
+        desc: "Ayodhya Dham mein shradhaluon ke liye aashray aur prasad seva kendra.",
+        address: "Ram Path, Near Hanumangarhi, Ayodhya, UP",
+        phone: "+919876543211",
+        phoneDisplay: "+91 98765 43211",
+        upi: "ayodhya.seva@upi"
+      },
+      gorakhpur: {
+        city: "Gorakhpur, Uttar Pradesh",
+        title: "Gorakhnath Seva Dharmshala",
+        desc: "Gorakhpur mein yatriyon aur zaruratmand parivaron ke liye nishulk vishram grih.",
+        address: "Gorakhnath Mandir Road, Gorakhpur, UP",
+        phone: "+919876543212",
+        phoneDisplay: "+91 98765 43212",
+        upi: "gorakhpur.seva@upi"
+      },
+      mathura: {
+        city: "Mathura, Uttar Pradesh",
+        title: "Shree Krishna Dharmshala",
+        desc: "Mathura-Vrindavan yatriyon ke liye seva aur vishram sthal.",
+        address: "Janmabhoomi Link Road, Mathura, UP",
+        phone: "+919876543213",
+        phoneDisplay: "+91 98765 43213",
+        upi: "mathura.seva@upi"
+      }
+    };
+
+    let currentUpi = "";
+
+    function openDharmshala(key) {
+      const data = dharmshalaList[key];
+      if (!data) return;
+
+      document.getElementById("modalCity").innerText = "📍 " + data.city;
+      document.getElementById("modalTitle").innerText = data.title;
+      document.getElementById("modalDesc").innerText = data.desc;
+      document.getElementById("modalAddress").innerText = data.address;
+      document.getElementById("modalPhone").innerText = data.phoneDisplay;
+      document.getElementById("modalUpi").innerText = data.upi;
+
+      currentUpi = data.upi;
+
+      document.getElementById("upiBtn").href = `upi://pay?pa=${data.upi}&pn=${encodeURIComponent(data.title)}&cu=INR`;
+      document.getElementById("callBtn").href = `tel:${data.phone}`;
+
+      document.getElementById("dharmshalaModal").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("dharmshalaModal").style.display = "none";
+    }
+
+    function outsideClick(event) {
+      if (event.target.id === "dharmshalaModal") {
+        closeModal();
+      }
+    }
+
+    function copyUpi() {
+      navigator.clipboard.writeText(currentUpi);
+      alert("UPI ID copy ho gayi hai: " + currentUpi);
+    }
+  </script>
+
+</body>
+</html>
